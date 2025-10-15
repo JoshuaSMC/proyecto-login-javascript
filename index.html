@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Login Proyect</title>
+</head>
+<body>
+    
+    <form id="loginForm">
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" required autocomplete="off">
+        <div id="emailError" class="error-massage"></div>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required autocomplete="off">
+        <spam id="show-hide">Show/Hide</spam>
+        <div id="passwordError" class="error-massage"></div>
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" required autocomplete="off">
+        <div id="confirmPasswordError" class="error-massage"></div> 
+
+        <input type="submit" value="Login">
+
+    </form> 
+
+    <script src="script.js"></script>
+
+</body>
+</html>
